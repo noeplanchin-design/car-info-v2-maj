@@ -1,4 +1,4 @@
-39
-6.9
-1ddac65045efea9738b19ed8d8225e0932720d67ed3aced7398246a89a7b41a0
-• 4 nouveaux styles d'interface (Thème, en mode modification) : Verre, Néon, Digital, Clair — cases, compteurs et chiffres redessinés
+40
+7.0
+d9b81ff83762f60c1497c92aa0b22541364fe6dce67679e308ec2e11dd0cb901
+• Jauges sous les chiffres : température (bleu → vert → rouge, repère à 90 °C), conso (vert → rouge), autonomie en jauge d'essence, batterie en forme de pile, puissance et vitesse moyenne
