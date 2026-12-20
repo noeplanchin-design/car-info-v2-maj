@@ -1,4 +1,5 @@
-34
-6.4
-4f3ac2b03202ea5a91ca0b266a22101780547bbb469e5a95b46e0f6dc3e323c6
-• Boîtier OBD : la connexion Bluetooth reste ouverte quand tu passes sur CarPlay, plus de déconnexion au retour
+35
+6.5
+2b4c55b5536eb5a030ca90e0901079a514f310cdb4e853b209a1e13aa83c63bf
+• Musique plus fluide avec CarPlay : quand le tableau de bord n'est pas affiché, l'OBD ne lit plus qu'une valeur toutes les 2 s (connexion gardée, Bluetooth libre pour le reste)
+• Comprend aussi la 6.4 : la connexion OBD reste ouverte pendant CarPlay
