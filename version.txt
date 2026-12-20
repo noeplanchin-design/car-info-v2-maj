@@ -1,6 +1,4 @@
-29
-5.9
-0eca671e93e4917927be5c34ea648a239c8892f3e819116ec2db91ba15addd1a
-• Animations refaites : elles marchent même quand Android les a coupées (pas besoin du mode développeur).
-• Cases : redimensionnement deux fois plus fin, et elles peuvent être plus petites qu'avant.
-• Mode modification : chaque case affiche une valeur d'exemple pour voir le rendu.
+30
+6.0
+e0e85d4b0c7395632da538756c7bab6ad3aba2c1d65c757f86844dab2c44e174
+• Les nouvelles versions sont cherchées toutes les 5 secondes, seulement quand l'autoradio a Internet (tableau de bord affiché).
