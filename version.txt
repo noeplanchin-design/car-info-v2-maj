@@ -1,5 +1,7 @@
-26
-5.6
-ca27f85fb0dacd8175ac420d260137514d590b41877da0e0e788e2e4a5e2ec56
-Test de mise à jour : si tu lis ceci, les mises à jour marchent ✔
-Nouveau : le bouton « Mise à jour » est toujours en haut, entre l'heure et CarPlay.
+27
+5.7
+3b16fbc038cb08c17404c122d3d1acc58666c74c8a13f85dbbecff99dfc07bed
+• Animations : elles marchent maintenant même si Android les a coupées sur l'autoradio.
+• Changement de préréglage (1, 2, 3) : le tableau glisse comme une page.
+• Défauts : s'ouvrent dans une vraie page plein écran, avec l'explication de chaque défaut.
+• Réglages, boîtier OBD, diagnostic : les pages arrivent en glissant.
