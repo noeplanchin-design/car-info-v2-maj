@@ -1,4 +1,5 @@
-30
-6.0
-e0e85d4b0c7395632da538756c7bab6ad3aba2c1d65c757f86844dab2c44e174
-• Les nouvelles versions sont cherchées toutes les 5 secondes, seulement quand l'autoradio a Internet (tableau de bord affiché).
+31
+6.1
+0c780757eb1de096c5e1c7949a6f9061ebf9995c749b37a0b576ffaeaa00d69c
+• Contrôle des aiguilles : au lancement et au réveil de l'autoradio, le compteur et le compte-tours montent jusqu'au bout puis redescendent.
+• Compteur de vitesse jusqu'à 220 km/h, comme celui de la 207 (compte-tours jusqu'à 7000 tr/min).
