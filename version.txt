@@ -1,0 +1,4 @@
+25
+5.5
+9862bf40a89d52f04177d4219982b28ddeb4e217bfd0d3a2ca92f8d1baf61bef
+Les mises à jour arrivent maintenant directement dans l'appli. Nouveau logo style course et animations partout.
