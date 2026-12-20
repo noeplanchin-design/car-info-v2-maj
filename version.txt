@@ -1,4 +1,4 @@
-42
-7.2
-f9557a5e2558b42ca9624125fbf412a9bafe980c6e9c7c4f52ab8cba88dbb6fe
-• Les 7 thèmes dans « ◐ Thème » (Verre, Néon, Digital, Clair étaient introuvables) • Police intégrée à l'appli • Forme de la jauge au choix pour chaque case : en mode modification, touchez la case
+43
+7.3
+2b8891f14a32478c5e19f86dce9b38a5346055de9f251832e748c10b3f78dd75
+• Polices au choix (Aa Police, en mode modification) : Orbitron, Rajdhani, Exo 2, Teko, Oxanium, Roboto… • Polices mieux chargées sur les autoradios, état visible dans les réglages
