@@ -1,4 +1,6 @@
-28
-5.8
-7ea90a85d9b011a163dfc3da6c3883e76729e9ff263d91581a11c543d240a234
-• Après une mise à jour, Car Info V2 se rouvre toute seule.
+29
+5.9
+0eca671e93e4917927be5c34ea648a239c8892f3e819116ec2db91ba15addd1a
+• Animations refaites : elles marchent même quand Android les a coupées (pas besoin du mode développeur).
+• Cases : redimensionnement deux fois plus fin, et elles peuvent être plus petites qu'avant.
+• Mode modification : chaque case affiche une valeur d'exemple pour voir le rendu.
