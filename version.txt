@@ -1,4 +1,4 @@
-38
-6.8
-7b50ddeac57b7ca7a1ad58c30901cc01138a5128a345bff3ee359bc3c7483afd
-• Bouton du commodo : si l'appli d'origine s'ouvre après Car Info V2, on repasse devant • Mode démo (Réglages) : moteur simulé au clavier, L accélérateur, M couper, Q accélérer, S freiner ; valeurs d'exemple partout
+39
+6.9
+1ddac65045efea9738b19ed8d8225e0932720d67ed3aced7398246a89a7b41a0
+• 4 nouveaux styles d'interface (Thème, en mode modification) : Verre, Néon, Digital, Clair — cases, compteurs et chiffres redessinés
