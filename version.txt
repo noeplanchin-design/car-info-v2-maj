@@ -1,4 +1,5 @@
-25
-5.5
-9862bf40a89d52f04177d4219982b28ddeb4e217bfd0d3a2ca92f8d1baf61bef
-Les mises à jour arrivent maintenant directement dans l'appli. Nouveau logo style course et animations partout.
+26
+5.6
+ca27f85fb0dacd8175ac420d260137514d590b41877da0e0e788e2e4a5e2ec56
+Test de mise à jour : si tu lis ceci, les mises à jour marchent ✔
+Nouveau : le bouton « Mise à jour » est toujours en haut, entre l'heure et CarPlay.
