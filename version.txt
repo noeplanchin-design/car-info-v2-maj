@@ -1,5 +1,4 @@
-31
-6.1
-0c780757eb1de096c5e1c7949a6f9061ebf9995c749b37a0b576ffaeaa00d69c
-• Contrôle des aiguilles : au lancement et au réveil de l'autoradio, le compteur et le compte-tours montent jusqu'au bout puis redescendent.
-• Compteur de vitesse jusqu'à 220 km/h, comme celui de la 207 (compte-tours jusqu'à 7000 tr/min).
+32
+6.2
+b6e4af4af7186ceda03ee31372121912a6f06e7e99bf680dc9970908268e7e01
+• Température d'huile : les chiffres passent au vert à partir de 80 °C (moteur chaud).
