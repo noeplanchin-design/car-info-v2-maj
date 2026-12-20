@@ -1,5 +1,4 @@
-37
-6.7
-e78d4472393ed1f1ab2e1d54f0b610a909306b0aab0631547a6467ae2ea32a79
-• Compte-tours : l'aiguille anticipe (elle suit la tendance entre deux mesures) pour coller au régime réel
-• Nombre de mesures par seconde affiché sous le compte-tours
+38
+6.8
+7b50ddeac57b7ca7a1ad58c30901cc01138a5128a345bff3ee359bc3c7483afd
+• Bouton du commodo : si l'appli d'origine s'ouvre après Car Info V2, on repasse devant • Mode démo (Réglages) : moteur simulé au clavier, L accélérateur, M couper, Q accélérer, S freiner ; valeurs d'exemple partout
