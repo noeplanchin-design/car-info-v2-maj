@@ -1,4 +1,4 @@
-41
-7.1
-6ea14fdccb7b8f95a0e0cc0f77b8fc09252217bbe3545c696cc5c01303d702bf
-• Les jauges changent de forme avec la case : barre (case large), cercle (grande case carrée), barre debout / thermomètre / pile (case haute et étroite)
+42
+7.2
+f9557a5e2558b42ca9624125fbf412a9bafe980c6e9c7c4f52ab8cba88dbb6fe
+• Les 7 thèmes dans « ◐ Thème » (Verre, Néon, Digital, Clair étaient introuvables) • Police intégrée à l'appli • Forme de la jauge au choix pour chaque case : en mode modification, touchez la case
