@@ -1,9 +1,4 @@
-33
-6.3
-609e8eb12107e0b790fadfc26bc464d7b859eecee0360ad6a95f4084c6a7ad85
-• Compte-tours et vitesse actualisés le plus vite possible (aiguilles presque instantanées)
-• Boutons musique ⏮ ⏯ ⏭ : passent aussi par les boutons de la notification du lecteur
-• Défauts : un défaut affiché quelques secondes (airbag…) reste dans la liste, avec l'heure
-• Conso moyenne : remise à zéro renforcée ; conso moyenne totale remise à zéro possible
-• Ouverture au démarrage et au réveil plus fiable
-• Thèmes : Classique, Sport (noir et rouge), Nuit — bouton « Thème » en mode personnalisation
+34
+6.4
+4f3ac2b03202ea5a91ca0b266a22101780547bbb469e5a95b46e0f6dc3e323c6
+• Boîtier OBD : la connexion Bluetooth reste ouverte quand tu passes sur CarPlay, plus de déconnexion au retour
