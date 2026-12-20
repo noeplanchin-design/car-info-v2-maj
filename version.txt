@@ -1,4 +1,9 @@
-32
-6.2
-b6e4af4af7186ceda03ee31372121912a6f06e7e99bf680dc9970908268e7e01
-• Température d'huile : les chiffres passent au vert à partir de 80 °C (moteur chaud).
+33
+6.3
+609e8eb12107e0b790fadfc26bc464d7b859eecee0360ad6a95f4084c6a7ad85
+• Compte-tours et vitesse actualisés le plus vite possible (aiguilles presque instantanées)
+• Boutons musique ⏮ ⏯ ⏭ : passent aussi par les boutons de la notification du lecteur
+• Défauts : un défaut affiché quelques secondes (airbag…) reste dans la liste, avec l'heure
+• Conso moyenne : remise à zéro renforcée ; conso moyenne totale remise à zéro possible
+• Ouverture au démarrage et au réveil plus fiable
+• Thèmes : Classique, Sport (noir et rouge), Nuit — bouton « Thème » en mode personnalisation
