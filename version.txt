@@ -1,5 +1,6 @@
-35
-6.5
-2b4c55b5536eb5a030ca90e0901079a514f310cdb4e853b209a1e13aa83c63bf
-• Musique plus fluide avec CarPlay : quand le tableau de bord n'est pas affiché, l'OBD ne lit plus qu'une valeur toutes les 2 s (connexion gardée, Bluetooth libre pour le reste)
-• Comprend aussi la 6.4 : la connexion OBD reste ouverte pendant CarPlay
+36
+6.6
+96ca94d70b12864844ae4ac1a8ad00a0da0979457b4d54c7cc4dd9cc15e071a8
+• Compte-tours plus rapide : le régime est demandé une fois sur deux à la voiture
+• Aiguilles beaucoup plus fluides : elles gardent leur élan d'une mesure à l'autre, sans à-coups ni rebond
+• Une réponse ratée de la voiture ne fait plus retomber l'aiguille
