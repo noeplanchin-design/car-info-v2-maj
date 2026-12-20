@@ -1,4 +1,7 @@
-46
-7.6
-645cdc03265f283ab910a668189a3b1d895885a4f337c80d839704a60f3e2967
-4 thèmes sport : Circuit, Rallye, Turbo, Livrée. Nouveaux thèmes Rétro, HUD, Liquide. Au rupteur, tout le tour de l'écran clignote en rouge (réglable dans la clé à molette). Menus Thème, Police et Jauge avec aperçus. Liste des polices écrite dans chaque police.
+48
+7.8
+734793b534898bf06af4ef09b7c7b1737ce6c66502deb750fc48aac382b06021
+Thèmes Combiné : écran complet façon tableau de bord (7 styles)
+Touchez une mesure du combiné pour la changer
+Nouvel onglet Couleur : chaque thème dans la couleur de votre choix
+Les mises à jour s'affichent au démarrage
