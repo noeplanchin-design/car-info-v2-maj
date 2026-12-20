@@ -1,6 +1,5 @@
-36
-6.6
-96ca94d70b12864844ae4ac1a8ad00a0da0979457b4d54c7cc4dd9cc15e071a8
-• Compte-tours plus rapide : le régime est demandé une fois sur deux à la voiture
-• Aiguilles beaucoup plus fluides : elles gardent leur élan d'une mesure à l'autre, sans à-coups ni rebond
-• Une réponse ratée de la voiture ne fait plus retomber l'aiguille
+37
+6.7
+e78d4472393ed1f1ab2e1d54f0b610a909306b0aab0631547a6467ae2ea32a79
+• Compte-tours : l'aiguille anticipe (elle suit la tendance entre deux mesures) pour coller au régime réel
+• Nombre de mesures par seconde affiché sous le compte-tours
