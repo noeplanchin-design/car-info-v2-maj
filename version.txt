@@ -1,5 +1,8 @@
-50
-7.10
-1db9556f518fd833c2168c9243058faa9ce0422db7f7ab461eafde5d7b6ddc71
-Combiné : reste appuyé sur une mesure pour la changer
-Un simple toucher ne change plus rien par erreur
+51
+7.11
+9129839437433555d1847fe39846966a94ad61df797e9a965551df6e1bc2e3e0
+Chrono automatique : 0-100, 400 m et 80-120 (bouton ⏱)
+Démarrage animé et pages en relief 3D
+Moteur froid : reste sous 3 000 tr/min, puis moteur chaud
+Entretien et batterie : rappels vidange, CT, courroie, pneus
+Annonces vocales (à couper dans les Réglages)
