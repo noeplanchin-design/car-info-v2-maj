@@ -1,7 +1,7 @@
-48
-7.8
-734793b534898bf06af4ef09b7c7b1737ce6c66502deb750fc48aac382b06021
-Thèmes Combiné : écran complet façon tableau de bord (7 styles)
-Touchez une mesure du combiné pour la changer
-Nouvel onglet Couleur : chaque thème dans la couleur de votre choix
-Les mises à jour s'affichent au démarrage
+49
+7.9
+014734b3b2c941ddf0585573f794ee5320518b04c4bcda1f9022478a0d46e291
+Combiné : touche une mesure sur le côté pour la remplacer
+La mesure touchée est encadrée pendant le choix
+Combiné plus fluide
+Appui long ailleurs : thème, couleur, police
