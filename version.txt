@@ -1,8 +1,6 @@
-51
-7.11
-9129839437433555d1847fe39846966a94ad61df797e9a965551df6e1bc2e3e0
-Chrono automatique : 0-100, 400 m et 80-120 (bouton ⏱)
-Démarrage animé et pages en relief 3D
-Moteur froid : reste sous 3 000 tr/min, puis moteur chaud
-Entretien et batterie : rappels vidange, CT, courroie, pneus
-Annonces vocales (à couper dans les Réglages)
+52
+7.12
+6a3cc994c71bcf96b3c6e0e805db7dc6bbce4ecd61bd9fe68c0afef94f56e600
+Compte-tours plus rapide : une seule question par mesure au lieu de deux
+Attente du boîtier réduite au minimum
+Diagnostic : vitesse de la liaison avec la voiture (rapide ou lente)
