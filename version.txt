@@ -1,6 +1,4 @@
-53
-7.13
-04f64d17a1bba19e8aba1020abfec8c5ce6ae05817ceee1bfb547c5ae1636f2e
-Mode permanent (Réglages) : l'appli devient l'écran d'accueil
-Home : bascule entre Car Info V2 et Z-Link
-Home tenu 3 s (ou logo tenu 3 s) : accueil de l'autoradio
+54
+7.14
+1c93b93274f6d219468e6db6860ba0e5318e3117fd60847498fea3929176345a
+Changement de thème, police ou couleur : simple fondu rapide, sans animation en relief
