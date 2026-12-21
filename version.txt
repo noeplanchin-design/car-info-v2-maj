@@ -1,7 +1,5 @@
-49
-7.9
-014734b3b2c941ddf0585573f794ee5320518b04c4bcda1f9022478a0d46e291
-Combiné : touche une mesure sur le côté pour la remplacer
-La mesure touchée est encadrée pendant le choix
-Combiné plus fluide
-Appui long ailleurs : thème, couleur, police
+50
+7.10
+1db9556f518fd833c2168c9243058faa9ce0422db7f7ab461eafde5d7b6ddc71
+Combiné : reste appuyé sur une mesure pour la changer
+Un simple toucher ne change plus rien par erreur
