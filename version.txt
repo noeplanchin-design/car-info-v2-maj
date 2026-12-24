@@ -1,4 +1,5 @@
-54
-7.14
-1c93b93274f6d219468e6db6860ba0e5318e3117fd60847498fea3929176345a
-Changement de thème, police ou couleur : simple fondu rapide, sans animation en relief
+55
+7.15
+badc018b25f0c86cfe2aab9f48768760e62685a3d5c7c03dab5b8eeb20b0a3b0
+Mode démo : touches F, G, H pour entendre les annonces vocales
+Un bandeau prévient si la voix est muette (pas de voix française sur l'autoradio)
