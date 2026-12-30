@@ -1,4 +1,5 @@
-59
-7.19
-145305edd7a7faf4ac3394706ecba56a58150847b5bbdc0caafffbf7260f891c
-Le message « moteur froid » ne s'affiche plus pendant l'animation de démarrage : il arrive juste après
+60
+7.20
+88d61113b5e9d8245f8df9c6b2511cd7e619ee44f3b8e7a1ad55e52debec2adc
+Animation de démarrage : zoom sur le compte-tours, de plus en plus rapide en montant dans les tours
+Voiture plus noire et plus réaliste, vue de face mieux proportionnée
