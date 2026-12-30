@@ -1,5 +1,5 @@
-60
-7.20
-88d61113b5e9d8245f8df9c6b2511cd7e619ee44f3b8e7a1ad55e52debec2adc
-Animation de démarrage : zoom sur le compte-tours, de plus en plus rapide en montant dans les tours
-Voiture plus noire et plus réaliste, vue de face mieux proportionnée
+61
+7.21
+53a76844937564214ad55f1314437d2335bf1b00e77e31a9b7f65ba66d08e035
+Transition animée vers Z-Link et au retour
+Visualiseur de musique dans la case Musique (Android demande l'autorisation « micro » pour lire le son, rien n'est enregistré)
