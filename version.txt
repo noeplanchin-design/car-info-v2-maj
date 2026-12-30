@@ -1,5 +1,6 @@
-55
-7.15
-badc018b25f0c86cfe2aab9f48768760e62685a3d5c7c03dab5b8eeb20b0a3b0
-Mode démo : touches F, G, H pour entendre les annonces vocales
-Un bandeau prévient si la voix est muette (pas de voix française sur l'autoradio)
+58
+7.18
+db3e87ca79683f105fabdba3b95a577472c00de64bb65b929138b5f874d9603a
+Nouvelle animation de démarrage : phares LED, compte-tours au rupteur vu depuis le siège, puis la 207 qui arrive
+Effacer le voyant moteur depuis la page Diagnostic
+Glisser le doigt à gauche ou à droite pour changer de page
